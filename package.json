@@ -1,0 +1,1 @@
+{"description":"Plain HTML/CSS/JS travel blog starter with WorldWeatherWeb climate cards (package.json only defines local tests).","homepage":"https://worldweatherweb.com","license":"MIT","name":"worldweatherweb-travel-blog-starter","private":true,"scripts":{"serve":"python3 -m http.server 8000","test":"node --test test/*.test.mjs"},"version":"0.1.0"}

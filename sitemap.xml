@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- TODO: replace example.com with your domain, and add every new post. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://example.com/</loc></url>
+  <url><loc>https://example.com/about.html</loc></url>
+  <url><loc>https://example.com/posts/bali-in-august.html</loc></url>
+  <url><loc>https://example.com/posts/kyoto-when-to-go.html</loc></url>
+  <url><loc>https://example.com/posts/lisbon-in-july.html</loc></url>
+</urlset>

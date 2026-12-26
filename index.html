@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Slow Miles — a travel blog starter with real climate data</title>
+  <meta name="description" content="A plain HTML/CSS/JS travel blog starter with month-by-month climate cards for 158 destinations, powered by WorldWeatherWeb widget data. No build step.">
+  <!-- TODO: replace example.com with your domain (also in sitemap.xml, robots.txt, post pages). -->
+  <link rel="canonical" href="https://example.com/">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">Slow<span>Miles</span></a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="#posts">Posts</a>
+        <a href="#climate">Climate cards</a>
+        <a href="about.html">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="hero">
+    <div class="wrap">
+      <h1>Go when the weather is on your side.</h1>
+      <p>Trip reports and destination guides, each with a month-by-month
+         climate card — average highs, rain days and a 1–10 visit score —
+         so you can pick dates with data, not guesswork.</p>
+      <a class="button" href="#posts">Read the sample posts</a>
+      <a class="button secondary" href="https://worldweatherweb.com">Climate guides at WorldWeatherWeb</a>
+    </div>
+  </div>
+
+  <main class="wrap">
+    <section id="posts">
+      <h2>Latest posts</h2>
+      <p class="lede">Sample posts that ship with the starter. The climate
+         figures in them are real (WorldWeatherWeb normals); replace the
+         stories with your own.</p>
+      <div class="post-grid">
+        <article class="post-card">
+          <div class="eyebrow">Indonesia · Dry season</div>
+          <h3><a href="posts/bali-in-august.html">Bali in August: the dry-season sweet spot</a></h3>
+          <p>August is Bali's highest-rated month (7/10): 26.9°C highs, about
+             5 rain days and 10.3 hours of sun a day. Here's how to plan around it.</p>
+          <div class="meta">Sample post · Climate card inside</div>
+        </article>
+        <article class="post-card">
+          <div class="eyebrow">Japan · Timing</div>
+          <h3><a href="posts/kyoto-when-to-go.html">Kyoto: blossom season vs. the data's favourite month</a></h3>
+          <p>April gets the crowds, but May is Kyoto's best-rated month (5/10)
+             at 21.7°C. A honest look at the trade-off, month by month.</p>
+          <div class="meta">Sample post · Climate card inside</div>
+        </article>
+        <article class="post-card">
+          <div class="eyebrow">Portugal · City break</div>
+          <h3><a href="posts/lisbon-in-july.html">Lisbon in July scores 10/10 — and October is the sleeper pick</a></h3>
+          <p>July in Lisbon: 22.5°C, under one rain day, 11.3 hours of sun.
+             October keeps 20.7°C with a 7/10 score and thinner crowds.</p>
+          <div class="meta">Sample post · Climate card inside</div>
+        </article>
+      </div>
+    </section>
+
+    <section id="climate">
+      <h2>Climate cards, two ways</h2>
+      <p class="lede">This starter includes its own card component
+         (<code>assets/js/climate-cards.js</code>) that reads the public
+         WorldWeatherWeb widget data for any of 158 destinations — just add
+         <code>&lt;div data-climate-card="paris"&gt;&lt;/div&gt;</code> to a page.
+         Prefer the official embed? The WordPress plugin and the copy-paste
+         widget are linked in the footer.</p>
+
+      <!-- Own component, live widget data with offline snapshot fallback. -->
+      <div data-climate-card="paris">
+        <p>Paris climate by month — data by
+           <a href="https://worldweatherweb.com/best-time-to-visit/paris/">WorldWeatherWeb</a>.</p>
+      </div>
+
+      <h3>Official WorldWeatherWeb widget embed</h3>
+      <p class="lede">The same data via the hosted widget script
+         (also available as a
+         <a href="https://wordpress.org/plugins/worldweatherweb-climate-widget/">WordPress plugin</a>):</p>
+      <div class="worldweatherweb-widget" data-destination="bali" data-size="article">
+        <a href="https://worldweatherweb.com/weather/bali/august/">Bali climate by month — data by WorldWeatherWeb</a>
+      </div>
+      <script async src="https://worldweatherweb.com/widget.js"></script>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div>
+        <strong>SlowMiles</strong> — a travel blog starter.
+        Replace this footer with your own links.
+      </div>
+      <div>
+        Climate data: <a href="https://worldweatherweb.com">WorldWeatherWeb</a> ·
+        <a href="https://worldweatherweb.com/widget/">Widget picker</a> ·
+        <a href="https://wordpress.org/plugins/worldweatherweb-climate-widget/">WordPress plugin</a> ·
+        <a href="https://worldweatherweb.com/methodology/">Methodology</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/climate-cards.js" defer></script>
+</body>
+</html>
